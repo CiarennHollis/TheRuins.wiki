@@ -14,4 +14,4 @@ This journal will log the design process of the creation of this level from the 
 *
 
 ## Post-Production
-*
+* [3.2. Credits](https://github.com/CiarennHollis/TheRuins/wiki/3.2.--Credits)
