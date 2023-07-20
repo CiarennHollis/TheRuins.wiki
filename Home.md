@@ -8,10 +8,11 @@ This journal will log the design process of the creation of this level from the 
 
 ## Preproduction
 * [1.0. Theme](https://github.com/CiarennHollis/TheRuins/wiki/1.0.-Theme)
-* [1.1. Enemies](https://github.com/CiarennHollis/TheRuins/wiki/1.1.-Enemies)
-* [1.2. Areas and Bubble Diagram](https://github.com/CiarennHollis/TheRuins/wiki/1.2-Areas-and-Bubble-Diagram)
-* [1.3. Top Down and Gameplay Walkthroughs](https://github.com/CiarennHollis/TheRuins/wiki/1.3.-Top-Down-and-Gameplay-Walkthrough)
-* [1.4. Metrics](https://github.com/CiarennHollis/TheRuins/wiki/1.4.-Metrics)
+* [1.1. Narrative](https://github.com/CiarennHollis/TheRuins/wiki/1.1.-Narrative)
+* [1.2. Enemies](https://github.com/CiarennHollis/TheRuins/wiki/1.2.-Enemies)
+* [1.3. Areas and Bubble Diagram](https://github.com/CiarennHollis/TheRuins/wiki/1.3-Areas-and-Bubble-Diagram)
+* [1.4. Top Down and Gameplay Walkthroughs](https://github.com/CiarennHollis/TheRuins/wiki/1.4.-Top-Down-and-Gameplay-Walkthrough)
+* [1.5. Metrics](https://github.com/CiarennHollis/TheRuins/wiki/1.5.-Metrics)
 
 ## Production
 *
